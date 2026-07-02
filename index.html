@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập / Đăng ký - Cửa hàng trực tuyến</title>
+    <!-- Sử dụng Tailwind CSS qua CDN để giao diện đẹp và nhanh -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+
+    <div class="bg-white p-8 rounded-xl shadow-md w-full max-w-md">
+        <!-- Form Đăng Nhập -->
+        <div id="loginForm">
+            <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Đăng Nhập</h2>
+            <form id="formLogin" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Email / Tên đăng nhập</label>
+                    <input type="text" id="loginUsername" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Mật khẩu</label>
+                    <input type="password" id="loginPassword" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 text-white py-2 px-4 rounded-md hover:bg-indigo-700 transition">Đăng Nhập</button>
+            </form>
+            <p class="mt-4 text-sm text-center text-gray-600">
+                Chưa có tài khoản? <button onclick="toggleForms()" class="text-indigo-600 font-medium hover:underline">Đăng ký ngay</button>
+            </p>
+        </div>
+
+        <!-- Form Đăng Ký (Ẩn mặc định) -->
+        <div id="registerForm" class="hidden">
+            <h2 class="text-2xl font-bold mb-6 text-center text-gray-800">Đăng Ký Tài Khoản</h2>
+            <form id="formRegister" class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Tên hiển thị</label>
+                    <input type="text" id="regName" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Tên đăng nhập</label>
+                    <input type="text" id="regUsername" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Mật khẩu</label>
+                    <input type="password" id="regPassword" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                </div>
+                <button type="submit" class="w-full bg-green-600 text-white py-2 px-4 rounded-md hover:bg-green-700 transition">Đăng Ký</button>
+            </form>
+            <p class="mt-4 text-sm text-center text-gray-600">
+                Đã có tài khoản? <button onclick="toggleForms()" class="text-green-600 font-medium hover:underline">Đăng nhập</button>
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

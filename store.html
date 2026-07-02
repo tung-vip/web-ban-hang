@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Bán Hàng - TechStore</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Thanh điều hướng -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600 tracking-wide">TechStore</h1>
+            <div class="flex items-center space-x-4">
+                <span id="welcomeUser" class="text-gray-600 font-medium">Xin chào, Khách!</span>
+                <button onclick="logout()" class="bg-red-500 text-white px-3 py-1.5 rounded-md text-sm hover:bg-red-600 transition">Đăng xuất</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Khu vực chính -->
+    <main class="max-w-7xl mx-auto px-4 py-8">
+        <h2 class="text-3xl font-extrabold text-gray-900 mb-8">Sản phẩm nổi bật</h2>
+        
+        <!-- Danh sách sản phẩm (Grid) -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+            
+            <!-- Sản phẩm 1 -->
+            <div class="bg-white rounded-lg shadow overflow-hidden hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500" alt="Tai nghe" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg text-gray-900">Tai nghe Sony WH-1000XM4</h3>
+                    <p class="text-indigo-600 font-semibold mt-1">6,500,000 đ</p>
+                    <button onclick="addToCart('Tai nghe Sony')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition text-sm font-medium">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 2 -->
+            <div class="bg-white rounded-lg shadow overflow-hidden hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500" alt="Đồng hồ" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg text-gray-900">Đồng hồ thông minh Series 9</h3>
+                    <p class="text-indigo-600 font-semibold mt-1">10,990,000 đ</p>
+                    <button onclick="addToCart('Đồng hồ Series 9')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition text-sm font-medium">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 3 -->
+            <div class="bg-white rounded-lg shadow overflow-hidden hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500" alt="Giày" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg text-gray-900">Giày Thể Thao Sneaker Red</h3>
+                    <p class="text-indigo-600 font-semibold mt-1">2,300,000 đ</p>
+                    <button onclick="addToCart('Giày Sneaker')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition text-sm font-medium">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 4 -->
+            <div class="bg-white rounded-lg shadow overflow-hidden hover:shadow-lg transition">
+                <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=500" alt="Bàn phím" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <h3 class="font-bold text-lg text-gray-900">Bàn phím cơ Custom K87</h3>
+                    <p class="text-indigo-600 font-semibold mt-1">1,550,000 đ</p>
+                    <button onclick="addToCart('Bàn phím cơ K87')" class="mt-4 w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700 transition text-sm font-medium">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
